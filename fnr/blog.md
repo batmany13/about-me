@@ -23,6 +23,6 @@ A series co-written with a founder I advise, on [Graphify's blog](https://graphi
 | 2 | Fundamentals | [Fundamentals Matter](https://graphify.com/blog/fundamentals-matter) (Nov 6) | Cognitive surrender, taking an AI's answer as your own, and the engineering fundamentals that keep judgement with each person. |
 | 3 | Purpose | [Why Are You Shipping So Much?](https://graphify.com/blog/why-are-you-shipping-so-much) (Nov 12) | Output counts can't tell you whether the work mattered.  A stated purpose decides what's worth building, for people and agents alike. |
 | 4 | Teams | [Nobody Cares That Your Agent Did It](https://graphify.com/blog/nobody-cares-that-your-agent-did-it) (Nov 18) | When agents write the code and something breaks, the team still answers for it.  Context is a team sport, and so is accountability. |
-| 5 | Learning | Planned | A culture where what the team learns stays and compounds, so it keeps getting better. |
+| 5 | Learning | [Building a Learning Culture with Humans and Agents](https://graphify.com/blog/learning-culture-humans-and-agents) (Nov 26) | How accountability and trust let people and agents learn together: make agent work checkable, and widen its autonomy as the record holds up. |
 
-Seeded in [W45](2026-W45.md) and [W46](2026-W46.md).
+Seeded in [W45](2026-W45.md), [W46](2026-W46.md), [W47](2026-W47.md) and [W48](2026-W48.md).
